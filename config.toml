@@ -1,0 +1,373 @@
+schema_version = 2
+max_auto_tracks = 6
+auto_refresh_minutes = 30
+
+[seasons]
+spring = [3, 4, 5]
+summer = [6, 7, 8]
+autumn = [9, 10, 11]
+winter = [12, 1, 2]
+
+[[day_periods]]
+id = "dawn"
+label_zh = "黎明"
+windows = ["05:00-07:30"]
+
+[[day_periods]]
+id = "morning"
+label_zh = "上午"
+windows = ["07:30-12:00"]
+
+[[day_periods]]
+id = "afternoon"
+label_zh = "午后"
+windows = ["12:00-16:30"]
+
+[[day_periods]]
+id = "dusk"
+label_zh = "黄昏"
+windows = ["16:30-19:00"]
+
+[[day_periods]]
+id = "night"
+label_zh = "夜间"
+windows = ["19:00-05:00"]
+
+[sources.shieh_2015]
+title = "Acoustic and Temporal Partitioning of Cicada Assemblages in City and Mountain Environments"
+url = "https://doi.org/10.1371/journal.pone.0116794"
+accessed = "2026-07-24"
+
+[sources.lee_2003_part2]
+title = "Taxonomic Review of Cicadidae from Taiwan, Part 2: Dundubiini"
+url = "https://citeseerx.ist.psu.edu/document?doi=d3cecb395f5af9270b87569c4675e8c642450d08"
+accessed = "2026-07-24"
+
+[sources.taieol_meimuna_opalifera]
+title = "台湾生命大百科：寒蝉 Meimuna opalifera"
+url = "https://taieol.tw/pages/93280/articles"
+accessed = "2026-07-24"
+
+[sources.taieol_mogannia_hebes]
+title = "台湾生命大百科：草蝉 Mogannia hebes"
+url = "https://taieol.tw/pages/93298/articles"
+accessed = "2026-07-24"
+
+[sources.taieol_planopleura_takasagona]
+title = "台湾生命大百科：小蟪蛄 Planopleura takasagona"
+url = "https://taieol.tw/pages/93250/articles"
+accessed = "2026-07-24"
+
+[sources.nps_taiwan_cicadas]
+title = "台湾国家公园主题网：台湾常见蝉类"
+url = "https://www.taiwan.nps.gov.tw/home/zh-tw/quarterly/7938/7013"
+accessed = "2026-07-24"
+
+[sources.froghome_cicadas]
+title = "夜间动物声音资讯网：蝉"
+url = "https://www.froghome.org/Night/cicada/index.html"
+accessed = "2026-07-24"
+
+[sources.moe_tanna_ornatipennis]
+title = "教育百科：纹翅暮蝉 Tanna ornatipennis"
+url = "https://pedia.cloud.edu.tw/Entry/Detail/?title=Tanna%20ornatipennis%20Esaki%2C%201933"
+accessed = "2026-07-24"
+
+[sources.euterpnosia_varicolor_review]
+title = "Redescription of Euterpnosia varicolor"
+url = "https://www.readkong.com/page/redescription-of-euterpnosia-varicolor-and-description-of-1752142"
+accessed = "2026-07-24"
+
+[sources.japan_hyalessa_sources]
+title = "日本大阪市立自然史博物馆与环境省：ミンミンゼミ"
+url = "https://www2.omnh.jp/learning/ent/semi/minminzemi.html"
+accessed = "2026-07-24"
+
+[[cicadas]]
+id = "purana_apicalis"
+display_order = 10
+enabled = true
+auto_eligible = true
+auto_priority = 78
+common_name_zh = "台湾姬蝉"
+scientific_name = "Purana apicalis"
+media = "Sounds/Purana apicalis - Cicadas in Taiwan.mp4"
+volume = 60
+active_months = [5, 6, 7, 8, 9]
+peak_months = []
+calling_windows = ["05:30-08:00"]
+evidence_level = "high"
+evidence_note = "台湾种级文献：成虫5–9月，雄虫通常约05:30–08:00鸣叫。"
+source_ids = ["lee_2003_part2"]
+
+[[cicadas]]
+id = "tanna_sozanensis"
+display_order = 20
+enabled = true
+auto_eligible = true
+auto_priority = 65
+common_name_zh = "阳明山暮蝉"
+scientific_name = "Tanna sozanensis"
+media = "Sounds/Tanna sozanensis.mp4"
+volume = 58
+active_months = [5, 6, 7, 8, 9]
+peak_months = [6, 7, 8]
+calling_windows = ["05:00-07:30", "16:30-19:00"]
+evidence_level = "medium"
+evidence_note = "月份为暂定范围；种级资料确认主要在黎明、黄昏及阴天鸣叫。"
+source_ids = ["nps_taiwan_cicadas", "froghome_cicadas"]
+
+[[cicadas]]
+id = "meimuna_opalifera"
+display_order = 30
+enabled = true
+auto_eligible = true
+auto_priority = 82
+common_name_zh = "寒蝉"
+scientific_name = "Meimuna opalifera"
+media = "Sounds/Meimuna opalifera - Cicadas in Taiwan.mp4"
+volume = 58
+active_months = [6, 7, 8, 9, 10, 11]
+peak_months = [8, 9, 10]
+calling_windows = ["06:30-18:30"]
+evidence_level = "high"
+evidence_note = "台湾资料为6–11月、8–10月较多；自动录音支持白天鸣叫。"
+source_ids = ["taieol_meimuna_opalifera", "shieh_2015"]
+
+[[cicadas]]
+id = "cryptotympana_holsti"
+display_order = 40
+enabled = true
+auto_eligible = true
+auto_priority = 88
+common_name_zh = "台湾熊蝉"
+scientific_name = "Cryptotympana holsti"
+media = "Sounds/Cryptotympana holsti - Cicadas in Taiwan.mp4"
+volume = 54
+active_months = [5, 6, 7, 8, 9, 10, 11]
+peak_months = [6, 7]
+calling_windows = ["06:30-18:00"]
+evidence_level = "high"
+evidence_note = "2011年台湾山地自动录音：5月下半至11月初，6–7月最强，日间鸣叫。"
+source_ids = ["shieh_2015"]
+
+[[cicadas]]
+id = "tanna_ornatipennis"
+display_order = 50
+enabled = true
+auto_eligible = true
+auto_priority = 72
+common_name_zh = "纹翅暮蝉"
+scientific_name = "Tanna ornatipennis"
+media = "Sounds/Tanna ornatipennis - Cicadas in Taiwan│ Audio only.mp4"
+volume = 60
+active_months = [7, 8]
+peak_months = []
+calling_windows = ["16:30-19:00"]
+evidence_level = "high"
+evidence_note = "台湾种级资料：成虫7–8月，主要在傍晚鸣叫。"
+source_ids = ["moe_tanna_ornatipennis"]
+
+[[cicadas]]
+id = "tanna_taipinensis"
+display_order = 60
+enabled = true
+auto_eligible = true
+auto_priority = 74
+common_name_zh = "太平暮蝉"
+scientific_name = "Tanna taipinensis"
+media = "Sounds/Tanna taipinensis - Cicadas in Taiwan.mp4"
+volume = 60
+active_months = [5, 6, 7, 8, 9, 10]
+peak_months = []
+calling_windows = ["12:30-19:00"]
+evidence_level = "high"
+evidence_note = "2011年台湾山地自动录音：5–10月，活动集中于下午至黄昏。"
+source_ids = ["shieh_2015"]
+
+[[cicadas]]
+id = "platypleura_kaempferi"
+display_order = 70
+enabled = true
+auto_eligible = false
+auto_priority = 35
+common_name_zh = "蟪蛄"
+scientific_name = "Platypleura kaempferi"
+media = "Sounds/Platypleura kaempferi - Cicadas in Taiwan.mp4"
+volume = 56
+active_months = [4, 5, 6, 7, 8, 9]
+peak_months = []
+calling_windows = ["06:00-18:30"]
+evidence_level = "low"
+evidence_note = "台湾种级月份边界资料不足；只允许手动播放。"
+source_ids = ["nps_taiwan_cicadas"]
+
+[[cicadas]]
+id = "platypleura_takasagona"
+display_order = 80
+enabled = true
+auto_eligible = true
+auto_priority = 80
+common_name_zh = "小蟪蛄"
+scientific_name = "Platypleura takasagona"
+media = "Sounds/Platypleura takasagona - Cicadas in Taiwan.mp4"
+volume = 54
+active_months = [4, 5, 6, 7, 8]
+peak_months = [5, 6]
+calling_windows = ["05:30-18:30"]
+evidence_level = "high"
+evidence_note = "台湾生命大百科记载成虫4–8月；自动录音支持白昼鸣叫。"
+source_ids = ["taieol_planopleura_takasagona", "shieh_2015"]
+
+[[cicadas]]
+id = "platypleura_hilpa"
+display_order = 90
+enabled = true
+auto_eligible = false
+auto_priority = 20
+common_name_zh = "黄蟪蛄"
+scientific_name = "Platypleura hilpa"
+media = "Sounds/Platypleura hilpa - Cicadas in Taiwan.mp4"
+volume = 56
+active_months = []
+peak_months = []
+calling_windows = []
+evidence_level = "unknown"
+evidence_note = "尚无足够台湾种级物候与日内资料；只允许手动播放。"
+source_ids = []
+
+[[cicadas]]
+id = "cryptotympana_atrata"
+display_order = 100
+enabled = true
+auto_eligible = true
+auto_priority = 86
+common_name_zh = "红脉熊蝉"
+scientific_name = "Cryptotympana atrata"
+media = "Sounds/Cryptotympana atrata - Cicadas in Taiwan.mp4"
+volume = 52
+active_months = [6, 7, 8, 9]
+peak_months = [6, 7]
+calling_windows = ["06:00-18:30"]
+evidence_level = "high"
+evidence_note = "台湾熊蝉属约6–9月；2011年城市自动录音确认白天活动。"
+source_ids = ["nps_taiwan_cicadas", "shieh_2015"]
+
+[[cicadas]]
+id = "meimuna_iwasakii"
+display_order = 110
+enabled = true
+auto_eligible = false
+auto_priority = 20
+common_name_zh = "岩崎寒蝉"
+scientific_name = "Meimuna iwasakii"
+media = "Sounds/Meimuna iwasakii - Cicadas in Taiwan.mp4"
+volume = 58
+active_months = []
+peak_months = []
+calling_windows = ["06:00-18:30"]
+evidence_level = "low"
+evidence_note = "当前没有可靠的台湾种级月份资料；只允许手动播放。"
+source_ids = ["froghome_cicadas"]
+
+[[cicadas]]
+id = "mogannia_formosana"
+display_order = 120
+enabled = true
+auto_eligible = true
+auto_priority = 76
+common_name_zh = "黑翅草蝉"
+scientific_name = "Mogannia formosana"
+media = "Sounds/Mogannia formosana - Cicadas in Taiwan.mp4"
+volume = 58
+active_months = [5, 6, 7, 8, 9]
+peak_months = [5, 6]
+calling_windows = ["07:00-15:00"]
+evidence_level = "high"
+evidence_note = "2011年台湾山地自动录音：5月至9月上半，主要约07:30–14:30。"
+source_ids = ["shieh_2015"]
+
+[[cicadas]]
+id = "euterpnosia_varicolor"
+display_order = 130
+enabled = true
+auto_eligible = true
+auto_priority = 70
+common_name_zh = "太平姬春蝉"
+scientific_name = "Euterpnosia varicolor"
+media = "Sounds/Euterpnosia varicolor - Cicadas in Taiwan.mp4"
+volume = 58
+active_months = [5, 6]
+peak_months = []
+calling_windows = ["06:00-18:30"]
+evidence_level = "high"
+evidence_note = "分类修订记载成虫主要5–6月，雄虫喜晴天鸣叫。"
+source_ids = ["euterpnosia_varicolor_review"]
+
+[[cicadas]]
+id = "leptosemia_sakaii"
+display_order = 140
+enabled = true
+auto_eligible = true
+auto_priority = 78
+common_name_zh = "细蝉"
+scientific_name = "Leptosemia sakaii"
+media = "Sounds/Leptosemia sakaii - Cicadas in Taiwan.mp4"
+volume = 58
+active_months = [5, 6, 7]
+peak_months = [5, 6]
+calling_windows = ["07:00-18:30"]
+evidence_level = "high"
+evidence_note = "台湾种级研究：成虫5–7月，雄虫喜阳光；自动录音显示午后较强。"
+source_ids = ["lee_2003_part2", "shieh_2015"]
+
+[[cicadas]]
+id = "hyalessa_maculaticollis"
+display_order = 150
+enabled = true
+auto_eligible = true
+auto_priority = 52
+common_name_zh = "斑透翅蝉（Min-min）"
+scientific_name = "Hyalessa maculaticollis"
+media = "Sounds/Min-min cicada singing _ Hyalessa maculaticollis.mp4"
+volume = 56
+active_months = [7, 8, 9]
+peak_months = [8]
+calling_windows = ["06:00-18:30"]
+evidence_level = "medium"
+evidence_note = "采用日本资料：约7月中下旬至9月、日中鸣叫；不代表台湾季相。"
+source_ids = ["japan_hyalessa_sources"]
+
+[[cicadas]]
+id = "mogannia_hebes"
+display_order = 160
+enabled = true
+auto_eligible = true
+auto_priority = 68
+common_name_zh = "草蝉"
+scientific_name = "Mogannia hebes"
+media = "Sounds/Mogannia hebes - Cicadas in Taiwan.mp4"
+volume = 58
+active_months = [3, 4, 5, 6, 7, 8, 9]
+peak_months = []
+calling_windows = ["06:00-18:30"]
+evidence_level = "medium"
+evidence_note = "台湾生命大百科记载成虫3–9月；按草蝉属日间鸣叫实现。"
+source_ids = ["taieol_mogannia_hebes", "froghome_cicadas"]
+
+[[cicadas]]
+id = "semia_watanabei"
+display_order = 170
+enabled = true
+auto_eligible = true
+auto_priority = 66
+common_name_zh = "渡边幽蝉"
+scientific_name = "Semia watanabei"
+media = "Sounds/Semia watanabei - Cicadas in Taiwan.mp4"
+volume = 60
+active_months = [4, 5, 6]
+peak_months = [5]
+calling_windows = ["06:30-19:00"]
+evidence_level = "high"
+evidence_note = "2011年台湾山地自动录音：4月下半至6月下半，黄昏活动较明显。"
+source_ids = ["shieh_2015"]
